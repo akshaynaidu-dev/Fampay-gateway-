@@ -1,0 +1,6 @@
+{
+  "name": "FamPay Gateway Bot & Console",
+  "description": "Open-source Node.js (ESM) FamPay UPI payment gateway for Vercel with Firestore, Grammy Telegram bot onboarding, dynamic micro-paise collision avoidance, and an interactive web testbed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
