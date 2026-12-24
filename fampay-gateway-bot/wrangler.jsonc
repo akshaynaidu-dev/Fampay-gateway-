@@ -1,0 +1,6 @@
+{
+  "name": "fampay-gateway",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-05-01",
+  "compatibility_flags": ["nodejs_compat"]
+}
